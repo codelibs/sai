@@ -9,7 +9,7 @@ asm = "9.11.1"
 # TestNG 7 needs Java 11+, which the toolchain already guarantees. jcommander, bsh and
 # snakeyaml used to be declared next to it because the Ant build assembled the test classpath
 # by hand; nothing in the tree references them, and TestNG now brings what it needs itself.
-testng = "7.12.0"
+testng = "7.13.0"
 
 [libraries]
 asm-core = { module = "org.ow2.asm:asm", version.ref = "asm" }
